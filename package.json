@@ -1,6 +1,6 @@
 {
   "name": "dsh-image-gallery",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Summarize and browse all images generated in DSHM with clear model badges, model filters, prompt inspection, lightbox preview, and quick jump to source conversations.",
   "icon": "./assets/icon.svg",
   "type": "module",

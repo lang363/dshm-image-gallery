@@ -1,0 +1,5 @@
+# dsh-image-gallery bundle patch: mounts the dual-face plugin (Host + Client).
+- insert:
+    - id: dsh-image-gallery
+      name: dsh-image-gallery
+      disabled: !!js "[...ctx.loader.entries()].some((e) => e.options.name === 'dsh-image-gallery' && e.options.id !== 'dsh-image-gallery' && !e.disabled)"
